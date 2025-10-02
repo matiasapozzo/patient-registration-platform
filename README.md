@@ -48,6 +48,12 @@ docker compose down
 
 ## Testing the Application
 
+### Running E2E Tests
+
+```bash
+npm run test:e2e
+```
+
 ### Using cURL
 
 ```bash
